@@ -3,7 +3,7 @@
 
 package:
   name: r-bigstep
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b0f61ca86b49399a87db363ead448d34bbcf34356500bf0cbf3874ba25e214d8
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
